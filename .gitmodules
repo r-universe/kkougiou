@@ -1,4 +1,32 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/kkougiou/kkougiou.r-universe.dev
 	branch = HEAD
+[submodule "bivrfexact"]
+	path = bivrfexact
+	url = https://github.com/kkougiou/bivrfexact
+	branch = main
+[submodule "esmverse"]
+	path = esmverse
+	url = https://github.com/kkougiou/esmverse
+	branch = main
+[submodule "fastbiodiv"]
+	path = fastbiodiv
+	url = https://github.com/kkougiou/fastbiodiv
+	branch = main
+[submodule "fastcons"]
+	path = fastcons
+	url = https://github.com/kkougiou/fastcons
+	branch = main
+[submodule "fastesm"]
+	path = fastesm
+	url = https://github.com/kkougiou/fastesm
+	branch = main
+[submodule "fastnulls"]
+	path = fastnulls
+	url = https://github.com/kkougiou/fastnulls
+	branch = main
+[submodule "fastrelief"]
+	path = fastrelief
+	url = https://github.com/kkougiou/fastrelief
+	branch = main
