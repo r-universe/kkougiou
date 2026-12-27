@@ -1,0 +1,10 @@
+{
+  "id": 198107772,
+  "created_at": "2026-12-27T13:26:03.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["universe"]
+}
